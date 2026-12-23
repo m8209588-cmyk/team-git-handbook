@@ -40,3 +40,15 @@ git branch feature/login
 
 git switch feature/login
 
+
+
+\## Benefits of Git Branching
+
+\- It allows team members to work independently.
+
+\- It makes collaboration easier.
+
+\- It helps developers test new features safely.
+
+\- It keeps the main branch organized.
+
