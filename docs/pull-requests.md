@@ -39,7 +39,14 @@ To retrieve updates from the main branch:
 git switch main
 git pull origin main
 ```
+## 8. Advantages of Pull Requests
 
-## 8. Conclusion
+- They allow team members to review changes before merging.
+- They help identify errors and improve code quality.
+- They encourage communication and collaboration.
+- They maintain an organized development history.
+- They reduce the risk of introducing unwanted changes into the main branch.
+
+## 9. Conclusion
 
 Pull Requests are essential for teamwork in GitHub projects. They support collaboration, code review, communication, and controlled integration of changes. By using Pull Requests, software development teams can maintain an organized workflow and improve project quality.
