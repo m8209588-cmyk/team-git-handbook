@@ -26,19 +26,27 @@ Once the changes have been reviewed and accepted, the Maintainer can merge the P
 
 ## 7. Example Commands
 
-The following commands are commonly used when preparing and updating a Pull Request:
+The following commands are commonly used when working with pull requests.
+
+Push a feature branch to Github
 
 ```bash
 git push -u origin feature/pull-requests
-git status
 ```
 
-To retrieve updates from the main branch:
+Update the local main branch:
 
 ```bash
 git switch main
 git pull origin main
 ```
+Bring the latest main changes into your feature branch:
+
+git switch feature/pull-requests
+git merge main
+
+The git pull origin main command updates the local main branch with changes from GitHub. Merging main into the feature branch brings those updates into your ongoing work.  
+
 ## 8. Advantages of Pull Requests
 
 - They allow team members to review changes before merging.
