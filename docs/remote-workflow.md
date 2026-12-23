@@ -61,3 +61,10 @@ Remote Git workflow is important in software
 engineering because it allows developers to
 collaborate, share code, and manage project
 changes efficiently.
+## 5. Good Practices
+
+- Always pull the latest changes before starting work.
+- Use separate branches for different tasks.
+- Write clear commit messages.
+- Push changes regularly.
+- Review team members' contributions.
