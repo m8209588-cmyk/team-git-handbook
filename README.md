@@ -1,6 +1,6 @@
 ## Team Members 
--Memeber 1
--Memeber 2
--Memeber 3
--Memeber 4 
--Memeber 5
+-Member 1
+-Member 2
+-Member 3
+-Member 4 
+-Member 5
