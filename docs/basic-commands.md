@@ -26,7 +26,6 @@ The git log command displays previous commits.
 
    git add .
    git commit -m "Save changes"
-
 ## Importance of Git Commands
 
 - They help developers track project changes.
