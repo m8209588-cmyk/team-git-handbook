@@ -1,2 +1,7 @@
 ##Team members
--Meba Fikru-member 2(Contributer)
+-Member 1
+-Member 2
+-Member 3
+-Member 4
+-Member 5
+
